@@ -1,0 +1,2 @@
+今天修改了Android zaizai project,通过ios的开发，理解了MVC开发模式的优势，发现了之前Android工程的许多低质量代码，修改后甚是欢快，成就感油然而生。
+加油！
